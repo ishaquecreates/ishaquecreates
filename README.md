@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ishaquecreates/ishaquecreates/main/assets/banner.svg" width="100%" alt="Mohd Ishaque, Software Developer and Creative Technologist" />
+<img src="banner.svg" width="100%" alt="Mohd Ishaque, Software Developer and Creative Technologist" />
 
 <br /><br />
 
@@ -131,6 +131,6 @@ I create content about technology and web development, and I care about how peop
 
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/ishaquecreates/ishaquecreates/main/assets/footer.svg" width="100%" alt="Build it well. Tell its story." />
+<img src="footer.svg" width="100%" alt="Build it well. Tell its story." />
 
 </div>
